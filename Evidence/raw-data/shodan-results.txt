@@ -1,0 +1,76 @@
+# Shodan.io Results for megacorpone.com
+# Retrieved: February 1, 2026
+
+================================================================================
+HOST: 149.56.244.87 (www.megacorpone.com, ai.megacorpone.com)
+================================================================================
+Last Seen: 2026-01-27
+Country: Canada
+City: Vaudreuil-Dorion
+Organization: OVH Hosting, Inc.
+ISP: OVH SAS
+ASN: AS16276
+
+OPEN PORTS:
+-----------
+Port 22/TCP - SSH
+  Product: OpenSSH 9.2p1 Debian 2+deb12u7
+  
+Port 80/TCP - HTTP
+  Product: Apache httpd 2.4.66
+  Title: "MegaCorp One - Nanotechnology Is the Future"
+  
+Port 443/TCP - HTTPS
+  Product: Apache httpd 2.4.66
+  SSL Certificate:
+    - Issuer: Let's Encrypt E7
+    - Subject: CN=www.megacorpone.com
+    - Valid: Dec 30 2025 - Mar 30 2026
+    - SAN: DNS:ai.megacorpone.com, DNS:www.megacorpone.com
+
+WEB TECHNOLOGIES DETECTED:
+--------------------------
+- CDN: Google Hosted Libraries
+- JavaScript: jQuery 1.11.0, prettyPhoto
+- OS: Debian
+- UI Framework: Bootstrap
+- Web Server: Apache HTTP Server 2.4.66
+
+VULNERABILITIES DETECTED:
+-------------------------
+[HIGH] CVE-2020-11023 (CVSS 6.9) - jQuery XSS via <option> elements
+[HIGH] CVE-2020-11022 (CVSS 6.9) - jQuery XSS via DOM manipulation
+[MEDIUM] CVE-2019-11358 (CVSS 6.1) - jQuery Object.prototype pollution
+[MEDIUM] CVE-2015-9251 (CVSS 6.1) - jQuery XSS in cross-domain Ajax
+[HIGH] CVE-2013-4365 (CVSS 7.5) - mod_fcgid heap buffer overflow
+[MEDIUM] CVE-2013-2765 (CVSS 5.0) - ModSecurity DoS
+Additional legacy CVEs for Apache modules detected
+
+================================================================================
+HOST: 51.79.37.18 (ns1.megacorpone.com)
+================================================================================
+Last Seen: 2026-02-01
+Country: Canada
+City: Montréal
+Organization: OVH Hosting, Inc.
+ISP: OVH SAS
+ASN: AS16276
+
+OPEN PORTS:
+-----------
+Port 22/TCP - SSH
+  Product: OpenSSH 9.2p1 Debian 2+deb12u3
+  
+Port 53/TCP - DNS
+  Version: 9.18.24-1-Debian (BIND)
+  Resolver name: ns1
+  
+Port 53/UDP - DNS
+  Version: 9.18.24-1-Debian (BIND)
+  Resolver name: ns1
+
+================================================================================
+HOST: 167.114.21.64-79 (Internal subnet)
+================================================================================
+Note: No Shodan data available for most internal subnet IPs
+This suggests these hosts may not have public-facing services indexed

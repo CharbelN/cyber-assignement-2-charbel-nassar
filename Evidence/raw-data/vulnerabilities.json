@@ -1,0 +1,52 @@
+[
+  {
+    "cve_id": "CVE-2020-11023",
+    "cvss_score": 6.9,
+    "severity": "HIGH",
+    "affected_software": "jQuery < 3.5.0",
+    "detected_version": "jQuery 1.11.0",
+    "description": "XSS via <option> elements in DOM manipulation methods",
+    "remediation": "Upgrade jQuery to 3.5.0 or later",
+    "host": "149.56.244.87"
+  },
+  {
+    "cve_id": "CVE-2020-11022",
+    "cvss_score": 6.9,
+    "severity": "HIGH",
+    "affected_software": "jQuery >= 1.2 < 3.5.0",
+    "detected_version": "jQuery 1.11.0",
+    "description": "XSS via HTML from untrusted sources in DOM manipulation",
+    "remediation": "Upgrade jQuery to 3.5.0 or later",
+    "host": "149.56.244.87"
+  },
+  {
+    "cve_id": "CVE-2019-11358",
+    "cvss_score": 6.1,
+    "severity": "MEDIUM",
+    "affected_software": "jQuery < 3.4.0",
+    "detected_version": "jQuery 1.11.0",
+    "description": "Object.prototype pollution via jQuery.extend(true, {}, ...)",
+    "remediation": "Upgrade jQuery to 3.4.0 or later",
+    "host": "149.56.244.87"
+  },
+  {
+    "cve_id": "CVE-2015-9251",
+    "cvss_score": 6.1,
+    "severity": "MEDIUM",
+    "affected_software": "jQuery < 3.0.0",
+    "detected_version": "jQuery 1.11.0",
+    "description": "XSS in cross-domain Ajax without dataType option",
+    "remediation": "Upgrade jQuery to 3.0.0 or later",
+    "host": "149.56.244.87"
+  },
+  {
+    "cve_id": "CVE-2013-4365",
+    "cvss_score": 7.5,
+    "severity": "HIGH",
+    "affected_software": "mod_fcgid < 2.3.9",
+    "detected_version": "Unknown",
+    "description": "Heap-based buffer overflow in fcgid_header_bucket_read",
+    "remediation": "Upgrade mod_fcgid to 2.3.9 or later",
+    "host": "149.56.244.87"
+  }
+]

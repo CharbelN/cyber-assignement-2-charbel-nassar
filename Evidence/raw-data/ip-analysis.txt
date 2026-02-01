@@ -1,0 +1,67 @@
+# IP Address Analysis for megacorpone.com
+# Retrieved: February 1, 2026
+
+================================================================================
+IP RANGES AND HOSTING ANALYSIS
+================================================================================
+
+## Primary Web Hosting (OVH - Canada)
+IP Range: 149.56.244.x
+ASN: AS16276 (OVH SAS)
+Location: Vaudreuil-Dorion, Canada
+
+| IP Address      | Hostname                    | Services              |
+|-----------------|-----------------------------|-----------------------|
+| 149.56.244.87   | www.megacorpone.com         | HTTP/HTTPS/SSH        |
+| 149.56.244.87   | ai.megacorpone.com          | (same server)         |
+| 149.56.244.87   | www2.megacorpone.com        | (same server)         |
+
+## DNS Infrastructure (OVH - Canada)
+IP Range: Multiple OVH subnets
+ASN: AS16276 (OVH SAS)
+
+| IP Address      | Hostname                    | Services              |
+|-----------------|-----------------------------|-----------------------|
+| 51.79.37.18     | ns1.megacorpone.com         | DNS (53/TCP, 53/UDP), SSH |
+| 51.222.39.63    | ns2.megacorpone.com         | DNS (AXFR VULNERABLE) |
+| 66.70.207.180   | ns3.megacorpone.com         | DNS                   |
+
+## Internal Services Subnet (OVH - Canada)
+IP Range: 167.114.21.64 - 167.114.21.79 (16 IPs)
+ASN: AS16276 (OVH SAS)
+
+| IP Address      | Hostname                    | Purpose               |
+|-----------------|-----------------------------|-----------------------|
+| 167.114.21.64   | admin.megacorpone.com       | Admin Panel           |
+| 167.114.21.65   | beta.megacorpone.com        | Beta Environment      |
+| 167.114.21.66   | fs1.megacorpone.com         | File Server           |
+| 167.114.21.67   | intranet.megacorpone.com    | Intranet Portal       |
+| 167.114.21.68   | mail.megacorpone.com        | Mail Server (MX 50)   |
+| 167.114.21.69   | mail2.megacorpone.com       | Mail Server (MX 60)   |
+| 167.114.21.70   | router.megacorpone.com      | Network Router        |
+| 167.114.21.71   | siem.megacorpone.com        | SIEM System           |
+| 167.114.21.72   | snmp.megacorpone.com        | SNMP Monitoring       |
+| 167.114.21.73   | syslog.megacorpone.com      | Syslog Server         |
+| 167.114.21.74   | support.megacorpone.com     | Support Portal        |
+| 167.114.21.75   | test.megacorpone.com        | Test Environment      |
+| 167.114.21.76   | vpn.megacorpone.com         | VPN Gateway           |
+| 167.114.21.77   | vpn2.megacorpone.com        | Secondary VPN         |
+| 167.114.21.78   | vpndev.megacorpone.com      | VPN Development       |
+| 167.114.21.79   | vpnprod.megacorpone.com     | VPN Production        |
+
+## External Mail Services (Gandi)
+| MX Priority | Hostname               | Provider |
+|-------------|------------------------|----------|
+| 10          | fb.mail.gandi.net      | Gandi    |
+| 20          | spool.mail.gandi.net   | Gandi    |
+| 50          | mail.megacorpone.com   | Internal |
+| 60          | mail2.megacorpone.com  | Internal |
+
+================================================================================
+SUMMARY STATISTICS
+================================================================================
+Total Unique IP Addresses: 19
+Total Subdomains: 22
+Hosting Provider: OVH SAS (100% of infrastructure)
+Primary Location: Canada
+Total Open Ports Observed: 5 (22/SSH, 53/DNS, 80/HTTP, 443/HTTPS)

@@ -1,0 +1,23 @@
+subdomain,ip_address,description
+admin.megacorpone.com,167.114.21.64,Admin panel
+ai.megacorpone.com,149.56.244.87,AI services (same as main)
+beta.megacorpone.com,167.114.21.65,Beta/development environment
+fs1.megacorpone.com,167.114.21.66,File server
+intranet.megacorpone.com,167.114.21.67,Internal intranet portal
+mail.megacorpone.com,167.114.21.68,Primary mail server
+mail2.megacorpone.com,167.114.21.69,Secondary mail server
+ns1.megacorpone.com,51.79.37.18,Primary name server
+ns2.megacorpone.com,51.222.39.63,Secondary name server (AXFR vulnerable)
+ns3.megacorpone.com,66.70.207.180,Tertiary name server
+router.megacorpone.com,167.114.21.70,Network router
+siem.megacorpone.com,167.114.21.71,SIEM system
+snmp.megacorpone.com,167.114.21.72,SNMP monitoring
+support.megacorpone.com,167.114.21.74,Support portal
+syslog.megacorpone.com,167.114.21.73,Syslog server
+test.megacorpone.com,167.114.21.75,Test environment
+vpn.megacorpone.com,167.114.21.76,VPN gateway
+vpn2.megacorpone.com,167.114.21.77,Secondary VPN
+vpndev.megacorpone.com,167.114.21.78,VPN development
+vpnprod.megacorpone.com,167.114.21.79,VPN production
+www.megacorpone.com,149.56.244.87,Main website
+www2.megacorpone.com,149.56.244.87,Secondary website

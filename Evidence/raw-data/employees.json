@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Joe Sheer",
+    "title": "CEO",
+    "email": "joe@megacorpone.com",
+    "email_pattern": "firstname@domain",
+    "social_media": {
+      "twitter": "https://twitter.com/joe_sheer"
+    },
+    "source": "contact.html"
+  },
+  {
+    "name": "Mike Carlow",
+    "title": "VP Of Legal",
+    "email": "mcarlow@megacorpone.com",
+    "email_pattern": "firstinitial+lastname@domain",
+    "social_media": {},
+    "source": "contact.html"
+  },
+  {
+    "name": "Alan Grofield",
+    "title": "IT and Security Director",
+    "email": "agrofield@megacorpone.com",
+    "email_pattern": "firstinitial+lastname@domain",
+    "social_media": {},
+    "source": "contact.html"
+  }
+]

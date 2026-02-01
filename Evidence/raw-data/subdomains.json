@@ -1,0 +1,179 @@
+[
+  {
+    "subdomain": "admin.megacorpone.com",
+    "ip": "167.114.21.64",
+    "type": "A",
+    "ttl": 300,
+    "category": "admin",
+    "risk": "high"
+  },
+  {
+    "subdomain": "ai.megacorpone.com",
+    "ip": "149.56.244.87",
+    "type": "A",
+    "ttl": 300,
+    "category": "web",
+    "risk": "low"
+  },
+  {
+    "subdomain": "beta.megacorpone.com",
+    "ip": "167.114.21.65",
+    "type": "A",
+    "ttl": 300,
+    "category": "development",
+    "risk": "high"
+  },
+  {
+    "subdomain": "fs1.megacorpone.com",
+    "ip": "167.114.21.66",
+    "type": "A",
+    "ttl": 300,
+    "category": "fileserver",
+    "risk": "high"
+  },
+  {
+    "subdomain": "intranet.megacorpone.com",
+    "ip": "167.114.21.67",
+    "type": "A",
+    "ttl": 300,
+    "category": "internal",
+    "risk": "critical"
+  },
+  {
+    "subdomain": "mail.megacorpone.com",
+    "ip": "167.114.21.68",
+    "type": "A",
+    "ttl": 300,
+    "category": "mail",
+    "risk": "high"
+  },
+  {
+    "subdomain": "mail2.megacorpone.com",
+    "ip": "167.114.21.69",
+    "type": "A",
+    "ttl": 300,
+    "category": "mail",
+    "risk": "high"
+  },
+  {
+    "subdomain": "ns1.megacorpone.com",
+    "ip": "51.79.37.18",
+    "type": "A",
+    "ttl": 300,
+    "category": "dns",
+    "risk": "medium"
+  },
+  {
+    "subdomain": "ns2.megacorpone.com",
+    "ip": "51.222.39.63",
+    "type": "A",
+    "ttl": 300,
+    "category": "dns",
+    "risk": "critical",
+    "notes": "AXFR zone transfer allowed"
+  },
+  {
+    "subdomain": "ns3.megacorpone.com",
+    "ip": "66.70.207.180",
+    "type": "A",
+    "ttl": 300,
+    "category": "dns",
+    "risk": "medium"
+  },
+  {
+    "subdomain": "router.megacorpone.com",
+    "ip": "167.114.21.70",
+    "type": "A",
+    "ttl": 300,
+    "category": "network",
+    "risk": "critical"
+  },
+  {
+    "subdomain": "siem.megacorpone.com",
+    "ip": "167.114.21.71",
+    "type": "A",
+    "ttl": 300,
+    "category": "security",
+    "risk": "critical"
+  },
+  {
+    "subdomain": "snmp.megacorpone.com",
+    "ip": "167.114.21.72",
+    "type": "A",
+    "ttl": 300,
+    "category": "monitoring",
+    "risk": "high"
+  },
+  {
+    "subdomain": "support.megacorpone.com",
+    "ip": "167.114.21.74",
+    "type": "A",
+    "ttl": 300,
+    "category": "support",
+    "risk": "medium"
+  },
+  {
+    "subdomain": "syslog.megacorpone.com",
+    "ip": "167.114.21.73",
+    "type": "A",
+    "ttl": 300,
+    "category": "logging",
+    "risk": "high"
+  },
+  {
+    "subdomain": "test.megacorpone.com",
+    "ip": "167.114.21.75",
+    "type": "A",
+    "ttl": 300,
+    "category": "development",
+    "risk": "high"
+  },
+  {
+    "subdomain": "vpn.megacorpone.com",
+    "ip": "167.114.21.76",
+    "type": "A",
+    "ttl": 300,
+    "category": "vpn",
+    "risk": "critical"
+  },
+  {
+    "subdomain": "vpn2.megacorpone.com",
+    "ip": "167.114.21.77",
+    "type": "A",
+    "ttl": 300,
+    "category": "vpn",
+    "risk": "critical"
+  },
+  {
+    "subdomain": "vpndev.megacorpone.com",
+    "ip": "167.114.21.78",
+    "type": "A",
+    "ttl": 300,
+    "category": "vpn",
+    "risk": "critical"
+  },
+  {
+    "subdomain": "vpnprod.megacorpone.com",
+    "ip": "167.114.21.79",
+    "type": "A",
+    "ttl": 300,
+    "category": "vpn",
+    "risk": "critical"
+  },
+  {
+    "subdomain": "www.megacorpone.com",
+    "ip": "149.56.244.87",
+    "type": "A",
+    "ttl": 300,
+    "category": "web",
+    "risk": "low"
+  },
+  {
+    "subdomain": "www2.megacorpone.com",
+    "ip": "149.56.244.87",
+    "type": "A",
+    "ttl": 300,
+    "category": "web",
+    "risk": "low"
+  }
+]

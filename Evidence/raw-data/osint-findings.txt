@@ -1,0 +1,117 @@
+# OSINT Findings for megacorpone.com
+# Retrieved: February 1, 2026
+
+================================================================================
+COMPANY INFORMATION
+================================================================================
+Company Name: MegaCorp One
+Tagline: "Society. Redefined."
+Industry: Nanotechnology
+Description: Advanced nanotechnology company - nanomedicines, cell regeneration, 
+             military applications, smart weapons
+
+Physical Address:
+  2 Old Mill St
+  Rachel, NV 89001
+  United States
+
+Phone: (903) 883 - MEGA
+Website: http://www.megacorpone.com
+
+Note: This is a FICTITIOUS company by Offensive Security for training purposes
+
+================================================================================
+EXECUTIVE TEAM
+================================================================================
+1. Name: Joe Sheer
+   Title: CEO
+   Email: joe@megacorpone.com
+   Twitter: @joe_sheer (https://twitter.com/joe_sheer)
+   
+2. Name: Mike Carlow
+   Title: VP of Legal
+   Email: mcarlow@megacorpone.com
+   
+3. Name: Alan Grofield
+   Title: IT and Security Director
+   Email: agrofield@megacorpone.com
+
+================================================================================
+DEPARTMENT CONTACTS
+================================================================================
+Human Resources: hr@megacorpone.com
+Sales: sales@megacorpone.com
+Shipping: shipping@megacorpone.com
+
+================================================================================
+EMAIL ADDRESS PATTERNS DISCOVERED
+================================================================================
+Pattern 1: firstname@megacorpone.com (e.g., joe@megacorpone.com)
+Pattern 2: firstletter+lastname@megacorpone.com (e.g., mcarlow@megacorpone.com, agrofield@megacorpone.com)
+Pattern 3: department@megacorpone.com (e.g., hr@, sales@, shipping@)
+
+Confirmed Emails:
+- joe@megacorpone.com
+- mcarlow@megacorpone.com
+- agrofield@megacorpone.com
+- hr@megacorpone.com
+- sales@megacorpone.com
+- shipping@megacorpone.com
+- admin.megacorpone.com (from SOA record)
+
+================================================================================
+JOB POSTINGS (Reveals Technology Stack)
+================================================================================
+IT Positions:
+1. Citrix Administrator
+   - Technologies: Citrix, endpoint security solutions
+   - Notes: Remote work environment
+   
+2. Firewall Administrator
+   - Technologies: Firepass firewall
+   - Requirements: 3+ years firewall, 5+ years networking
+
+Other Positions:
+3. Sales Representative
+4. Compliance Enforcement Representative
+
+================================================================================
+SOCIAL MEDIA PRESENCE
+================================================================================
+1. Facebook: https://www.facebook.com/MegaCorp-One-393570024393695/
+2. Twitter: https://twitter.com/joe_sheer/ (CEO personal account)
+3. LinkedIn: https://www.linkedin.com/company/18268898/
+4. GitHub: https://github.com/megacorpone (152 followers)
+
+================================================================================
+GITHUB REPOSITORIES
+================================================================================
+Organization: megacorpone (https://github.com/megacorpone)
+Followers: 152
+
+Repositories:
+1. megacorpone.com (Public)
+   - Description: "dev backup for main site"
+   - Language: CSS
+   - Stars: 40, Forks: 51
+   - CRITICAL: Development backup exposed publicly!
+   
+2. git-test (Public)
+   - Description: "Exploring git as a replacement for our old SVN repositories"
+   - Stars: 1, Forks: 5
+   - Note: Migration from SVN suggests legacy systems
+
+================================================================================
+INTERNAL SERVICES EXPOSED (from website links)
+================================================================================
+- http://admin.megacorpone.com/admin/index.html
+- http://intranet.megacorpone.com/pear/
+- http://mail.megacorpone.com/menu/
+- http://mail2.megacorpone.com/smtp/relay/
+- http://siem.megacorpone.com/home/
+- http://support.megacorpone.com/ticket/requests/index.html
+- http://syslog.megacorpone.com/logs/sys/view.php
+- http://test.megacorpone.com/demo/index.php
+- http://vpn.megacorpone.com/diffie-hellman/
+- http://www2.megacorpone.com/test/newsite/index.php
+- http://beta.megacorpone.com/util/files/news.html
